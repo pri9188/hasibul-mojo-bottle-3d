@@ -222,7 +222,7 @@
     slosh.phoneZ=THREE.MathUtils.clamp(-(e.gamma||0)*Math.PI/180,-0.25,0.25);
     requestRender();
   });
-  new THREE.GLTFLoader().load('data:application/octet-stream;base64,'+window.GLB_B64',function(gltf){
+  new THREE.GLTFLoader().load('data:application/octet-stream;base64,'+window.GLB_B64,function(gltf){
     var model=gltf.scene;
     model.traverse(function(o){
       if(o.isMesh){
